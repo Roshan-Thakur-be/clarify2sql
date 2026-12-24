@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SQL Clarify — Text-to-SQL with a Clarification Engine
 
 Most text-to-SQL tools guess when a question is ambiguous. This one **asks first**.
@@ -93,3 +94,6 @@ Measure: accuracy and number of questions asked, with vs. without the clarificat
 - **Support agent** (`sqlclarify/support.py`): customer chat (`/help` in the CLI), files tickets (`tickets.db`),
   escalates angry/serious cases. `/wrong` reports the last answer as wrong with the query attached.
 - `TicketStore.failed_cases()` returns user-reported bad answers: add them to your evaluation set.
+=======
+# clarify2sql
+>>>>>>> dda83316979e5c37202ec8b171557892a8a42366
